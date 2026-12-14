@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <style>
+        body {
+            background-image: url("/static/wallpaper.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            color: white;
+            font-family: sans-serif;
+            padding: 20px;
+        }
+        .content {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: auto;
+        }
+        img {
+            max-width: 100%;
+            border: 2px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h2>Result of DICOM Image</h2>
+        <img src="/{{ image_path }}" alt="Annotated DICOM">
+
+        <h3>📋 DICOM Metadata</h3>
+        <ul>
+            <li><b>Modality:</b> {{ modality }}</li>
+            <li><b>Body Part:</b> {{ body_part }}</li>
+            <li><b>Patient Gender:</b> {{ gender }}</li>
+            <!-- <li><b>Image Shape:</b> {{ shape }}</li>
+            <li><b>Bit Depth:</b> {{ bit_depth }}</li> -->
+        </ul>
+
+        <!-- <h3>📈 Pixel Stats</h3>
+        <ul>
+            <li><b>Total Pixel Sum:</b> {{ pixel_sum }}</li>
+            <li><b>Mean:</b> {{ pixel_mean }}</li>
+            <li><b>Max:</b> {{ pixel_max }}</li>
+            <li><b>Min:</b> {{ pixel_min }}</li>
+        </ul> -->
+
+        <h3>🧠 Organ Counts</h3>
+        <ul>
+        {% for organ, count in organ_pixel_sums.items() %}
+            <li><b>{{ organ }}:</b> {{ count }} counts</li>
+        {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
