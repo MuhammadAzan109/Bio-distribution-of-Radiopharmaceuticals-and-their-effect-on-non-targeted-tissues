@@ -1,0 +1,29 @@
+# Medical imaging data and anything derived from patient scans (never commit)
+*.dcm
+*.DCM
+*.dicom
+data/*
+!data/README.md
+!data/.gitkeep
+app/uploads/*
+!app/uploads/.gitkeep
+app/static/annotated/*
+!app/static/annotated/.gitkeep
+
+# Model files produced by re-training (the deployed model in app/ is tracked)
+training/*.h5
+
+# Python environments and caches
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

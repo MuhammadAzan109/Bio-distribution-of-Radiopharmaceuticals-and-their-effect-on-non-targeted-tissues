@@ -1,0 +1,6 @@
+# Additional requirements for model training (training/main.py)
+-r requirements.txt
+scikit-learn
+scikit-image
+matplotlib
+seaborn
