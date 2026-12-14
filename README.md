@@ -3,8 +3,8 @@
 A deep-learning and web-based framework for analysing nuclear-medicine DICOM images. The system classifies the radiopharmaceutical type from a scan with a Convolutional Neural Network (CNN), highlights the liver, pancreas and kidney regions where unintended (non-targeted) uptake is of concern, and presents the results through a Flask web interface.
 
 > **Final Year Project, BS Data Science (2025)**
-> Department of Computer Science, University of Engineering & Technology, Peshawar
-> **Authors:** Ayesha Jamil, Muhammad Azan | **Supervisor:** Dr. Imran Khalil
+> Department of Computer Science, University of Engineering & Technology, Peshawar, in association with IRNUM Hospital Peshawar
+> **Authors:** Ayesha Jamil, Muhammad Azan | **Supervisors:** Dr. Imran Khalil, Dr. Iftikhar Ahmad
 
 ![System architecture](visuals/system_architecture.png)
 
