@@ -2,7 +2,7 @@
 
 **Title:** Bio-distribution of Radiopharmaceuticals and Their Effect on Non-Targeted Tissues
 **Authors:** Ayesha Jamil, Muhammad Azan
-**Supervisor:** Dr. Imran Khalil
+**Supervisor:** Dr. Imran Khalil, Dr. Iftikhar Ahmad 
 **Institution:** Department of Computer Science, University of Engineering & Technology, Peshawar
 **Programme:** BS Data Science, 2025
 
@@ -106,6 +106,6 @@ The project delivers an end-to-end pipeline from DICOM preprocessing to CNN clas
 
 ## 10. Acknowledgement
 
-The authors thank their supervisor, Dr. Imran Khalil, for his guidance, and their families and friends for their support.
+The authors thank their supervisor, Dr. Imran Khalil and Dr.Iftikhar Ahmad , for his guidance, and their families and friends for their support.
 
 *Complete references and the full text are available in the project thesis.*
