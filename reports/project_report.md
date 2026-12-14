@@ -1,9 +1,9 @@
 # Project Report
 
 **Title:** Bio-distribution of Radiopharmaceuticals and Their Effect on Non-Targeted Tissues
-**Authors:**Ayesha Jamil, Muhammad Azan**
-**Supervisors :**Dr. Imran Khalil,Dr.Iftikhar Ahmad**
-**Institution:** Department of Computer Science, University of Engineering & Technology, Peshawar
+**Authors:** Ayesha Jamil, Muhammad Azan
+**Supervisors:** Dr. Imran Khalil (Department of Computer Science, UET Peshawar); Dr. Iftikhar Ahmad (Principal Scientist, IRNUM Hospital Peshawar)
+**Institutions:** Department of Computer Science, University of Engineering & Technology, Peshawar; IRNUM Hospital Peshawar
 **Programme:** BS Data Science, 2025
 
 ---
