@@ -121,8 +121,10 @@ Key limitations include fixed ROI coordinates, a lightweight deployed model, and
 - **Ayesha Jamil**
 - **Muhammad Azan**
 
-Supervised by **Dr. Imran Khalil** , Department of Computer Science, University of Engineering & Technology, Peshawar.
-Supervised by **Dr. Iftikhar Ahmad**, Principle Scientist, IRNUM Hospital Peshawar
+Supervised by:
+
+- **Dr. Imran Khalil**, Department of Computer Science, University of Engineering & Technology, Peshawar
+- **Dr. Iftikhar Ahmad**, Principal Scientist, IRNUM Hospital Peshawar
 
 ## License
 
